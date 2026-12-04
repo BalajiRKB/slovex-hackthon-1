@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+*.tsbuildinfo
+data/*.sqlite3
+data/audio/
+data/videos/
+.env
+.env.local
+.DS_Store
+
+data/voices/
